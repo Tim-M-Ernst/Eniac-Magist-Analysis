@@ -74,3 +74,7 @@ This project analyzes the database of the Brazilian online marketplace **Magist*
 * **Giovanni** – Analytics & Research
 * **Mehrnoosh** – Analytics & Research
 * **Tim** – Analytics & Research
+
+## Repository Maintainer
+
+* **Tim Ernst** ([@Tim-M-Ernst](https://github.com/Tim-M-Ernst))
