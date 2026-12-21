@@ -1,5 +1,9 @@
 # 🇧🇷 Eniac Market Expansion to Brazil – E-Commerce Data Analysis using SQL and Tableau
 
+> 👥 **Team project** (Andreas Kunz, Georgij Vinnichenko, Giovanni Petraroli, Mehrnoosh Mohebi Damabi and Tim), WBS Coding School – Data Analytics & AI.
+> **My contribution:** analysis & presentation as part of the team.
+> Original repository: [georgijvinnichenko97/Eniac-Magist-Analysis](https://github.com/georgijvinnichenko97/Eniac-Magist-Analysis)
+
 ---
 
 ## 🎯 Project Overview
